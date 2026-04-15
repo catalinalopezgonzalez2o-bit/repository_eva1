@@ -8,7 +8,6 @@ body {
     background-color: #72adeb;
     font-family: Arial, sans-serif;
     width: 100%;
-    overflow-x: hidden;
 }
 
 header {
@@ -17,44 +16,47 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 4%;
+    padding: 20px 5%;
     width: 100%;
-    margin-bottom: 20px;
 }
 
 .header-izq {
     display: flex;
     align-items: center;
-    gap: 20px;
 }
 
 .logo img {
-    width: 50px;
+    width: 60px;
     height: auto;
+    margin-right: 20px;
 }
 
 nav ul {
     list-style: none;
     display: flex;
-    gap: 20px;
+}
+
+nav ul li {
+    margin-left: 25px;
 }
 
 nav ul li a {
     color: #72adeb;
     text-decoration: none;
     font-weight: bold;
+    font-size: 18px;
 }
 
 main {
     width: 100%;
-    padding: 0 4%;
+    padding: 20px 5%;
 }
 
 section {
     background-color: white;
     border: 3px solid black;
     margin-bottom: 20px;
-    padding: 20px;
+    padding: 25px;
     width: 100%;
 }
 
@@ -65,93 +67,139 @@ section {
 
 .seccion-datos {
     display: flex;
-    gap: 30px;
     align-items: center;
 }
 
+.gerente {
+    text-align: center;
+    margin-right: 40px;
+}
+
 .gerente img {
-    width: 200px;
+    width: 220px;
     border: 2px solid black;
 }
 
 .datosEmpresas ul {
     list-style: none;
-    line-height: 2;
+    line-height: 2.5;
+    font-size: 18px;
 }
 
 .login {
     display: flex;
     justify-content: center;
-    padding: 50px 0;
+    padding: 60px 0;
 }
 
 .IniciarSesion {
     border: 3px dashed black;
-    padding: 30px;
+    padding: 40px;
     background-color: #eeeeee;
     width: 100%;
-    max-width: 450px;
+    max-width: 500px;
+}
+
+.IniciarSesion h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
 }
 
 form input {
     width: 100%;
-    padding: 10px;
-    margin-top: 5px;
+    padding: 12px;
+    margin-top: 8px;
     border: 2px solid black;
+}
+
+.boton {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.boton button {
+    padding: 12px 50px;
+    background-color: #cccccc;
+    font-weight: bold;
+    border: 2px solid black;
+    cursor: pointer;
 }
 
 .seccionproductos {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
 }
 
 .seccionproductos article {
     border: 2px solid black;
-    padding: 15px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+    padding: 20px;
+    margin: 10px;
 }
 
 .IMAGEN img {
     width: 100%;
-    height: 180px;
+    height: 200px;
     object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.descripcion {
+    font-size: 16px;
+    background-color: #f4f4f4;
+    padding: 10px;
+    border-top: 1px solid black;
+    margin-top: 10px;
 }
 
 footer {
     text-align: center;
-    padding: 20px;
+    padding: 25px;
     font-weight: bold;
     background-color: white;
-    border-top: 3px solid black;
+    border: 3px solid black;
     width: 100%;
 }
 
 @media screen and (max-width: 650px) {
     header {
-        flex-direction: column;
+        display: block;
         padding: 20px;
     }
 
     header img {
-        width: 200px;
-        margin-bottom: 15px;
+        width: 250px;
+        margin: 0 auto 15px auto;
     }
 
     nav ul {
-        flex-direction: column;
+        display: block;
         text-align: center;
-        gap: 10px;
+    }
+
+    nav ul li {
+        margin: 10px 0;
     }
 
     .seccion-datos {
-        flex-direction: column;
-        text-align: center;
+        display: block;
+    }
+
+    .gerente {
+        margin-right: 0;
+        margin-bottom: 20px;
     }
 
     .seccionproductos {
-        grid-template-columns: 1fr;
+        display: block;
+    }
+
+    .seccionproductos article {
+        margin: 0 0 20px 0;
     }
 }
